@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:21:09+05:30",
+  "status": "pending",
+  "market_context": {
+    "bias": "neutral",
+    "reasons": [],
+    "cues": {
+      "sp500": {
+        "last": 7401.26,
+        "change_pct": -0.04,
+        "name": "S&P 500"
+      },
+      "nasdaq": {
+        "last": 24689.01,
+        "change_pct": -0.45,
+        "name": "Nasdaq"
+      },
+      "dow_futures": {
+        "last": 51097.0,
+        "change_pct": 0.23,
+        "name": "Dow futures"
+      },
+      "nasdaq_futures": {
+        "last": 27287.75,
+        "change_pct": -1.0,
+        "name": "Nasdaq futures"
+      },
+      "nikkei": {
+        "last": 60976.84,
+        "change_pct": 1.03,
+        "name": "Nikkei 225"
+      },
+      "hang_seng": {
+        "last": NaN,
+        "change_pct": NaN,
+        "name": "Hang Seng"
+      },
+      "brent": {
+        "last": 92.77,
+        "change_pct": -2.13,
+        "name": "Brent crude"
+      },
+      "gold": {
+        "last": 3669.9,
+        "change_pct": 1.16,
+        "name": "Gold"
+      },
+      "usdinr": {
+        "last": 92.53,
+        "change_pct": 0.28,
+        "name": "USD/INR"
+      }
+    }
+  },
+  "predictions": [],
+  "note": "LLM scoring failed after retries."
+}
