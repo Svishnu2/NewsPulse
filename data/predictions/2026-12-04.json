@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:56:32+05:30",
+  "status": "pending",
+  "market_context": {
+    "bias": "bearish",
+    "reasons": [
+      "US index futures trading down with Dow futures -0.61% and Nasdaq futures -0.82%",
+      "Asian markets exhibiting broad weakness with Nikkei down 0.57% and Hang Seng down 0.46%",
+      "Heightened domestic policy caution as markets brace for potential 25 to 50 bps RBI repo rate hike"
+    ],
+    "cues": {
+      "sp500": {
+        "last": 7405.98,
+        "change_pct": 0.06,
+        "name": "S&P 500"
+      },
+      "nasdaq": {
+        "last": 24773.02,
+        "change_pct": 0.34,
+        "name": "Nasdaq"
+      },
+      "dow_futures": {
+        "last": 51017.0,
+        "change_pct": -0.61,
+        "name": "Dow futures"
+      },
+      "nasdaq_futures": {
+        "last": 27189.0,
+        "change_pct": -0.82,
+        "name": "Nasdaq futures"
+      },
+      "nikkei": {
+        "last": 61257.45,
+        "change_pct": -0.57,
+        "name": "Nikkei 225"
+      },
+      "hang_seng": {
+        "last": 22432.87,
+        "change_pct": -0.46,
+        "name": "Hang Seng"
+      },
+      "brent": {
+        "last": 89.57,
+        "change_pct": -6.04,
+        "name": "Brent crude"
+      },
+      "gold": {
+        "last": 3724.7,
+        "change_pct": 1.23,
+        "name": "Gold"
+      },
+      "usdinr": {
+        "last": 92.87,
+        "change_pct": -0.12,
+        "name": "USD/INR"
+      }
+    }
+  },
+  "predictions": [
+    {
+      "symbol": "INDIGO",
+      "sector": "Aviation",
+      "direction": "LONG",
+      "confidence": 78,
+      "catalyst_type": "macro_sector",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "Crude oil plunged over 6% overnight to $89.57, offering substantial margin and operating cost relief for aviation.",
+      "source_headline": "Zee Business. . Stock Of The Day Buy Indigo Futures: SL 5450 Tgt 5575, 5625, 5700 Fall in Crude prices is beneficial",
+      "avg_turnover_cr": 538.04
+    },
+    {
+      "symbol": "DLF",
+      "sector": "Realty",
+      "direction": "SHORT",
+      "confidence": 72,
+      "catalyst_type": "macro_sector",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "Realty stocks face defensive selling as elevated inflation stokes fears of a sharp 25 to 50 bps RBI repo rate hike.",
+      "source_headline": "RBI Rate Hike: How Will Equities React If MPC Surprises With A Bigger 50 Bps Hike - Outlook Money",
+      "avg_turnover_cr": 249.95
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "sector": "NBFC",
+      "direction": "SHORT",
+      "confidence": 71,
+      "catalyst_type": "macro_sector",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "Anticipated central bank rate hike threatens cost of funds and retail lending net interest margins for large NBFCs.",
+      "source_headline": "RBI Repo Rate Hike December 2026: Will the MPC Raise Interest Rates by 25 or 50 Basis Points? - Equitypandit",
+      "avg_turnover_cr": 1102.5
+    },
+    {
+      "symbol": "OFSS",
+      "sector": "IT",
+      "direction": "SHORT",
+      "confidence": 70,
+      "catalyst_type": "macro_sector",
+      "priced_in": true,
+      "expected_behavior": "follow_through",
+      "rationale": "Overnight weakness in tech and sliding Nasdaq futures continue to pressure midcap IT names following soft sector guidance.",
+      "source_headline": "Nifty IT falls for third session as Salesforce outlook, weak US tech cues weigh; OFSS, Mphasis lead losses",
+      "avg_turnover_cr": 177.33
+    },
+    {
+      "symbol": "GODREJPROP",
+      "sector": "Realty",
+      "direction": "SHORT",
+      "confidence": 70,
+      "catalyst_type": "macro_sector",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "Rising rate expectations dampen housing demand sentiment and increase financing costs across high-beta real estate names.",
+      "source_headline": "RBI MPC Meeting: 25 BPS Or 50 BPS Repo Rate Hike Likely As Inflation Remains Elevated - ETV Bharat",
+      "avg_turnover_cr": 150.42
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "sector": "Auto",
+      "direction": "SHORT",
+      "confidence": 69,
+      "catalyst_type": "macro_sector",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "Auto sector faces risk-off positioning and demand headwinds under the overhang of imminent interest rate tightening.",
+      "source_headline": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
+      "avg_turnover_cr": 403.4
+    }
+  ]
+}

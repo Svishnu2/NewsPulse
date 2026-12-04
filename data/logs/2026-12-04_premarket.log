@@ -1,0 +1,36 @@
+2026-12-04 03:26:05,173 INFO newspulse.premarket: Pre-market job starting at 2026-12-04T08:56:05+05:30
+2026-12-04 03:26:05,174 INFO newspulse.premarket: News window: since 2026-12-03T15:30:00+05:30
+2026-12-04 03:26:05,625 INFO newspulse.premarket: Feed ET Markets                   -> 17 fresh items
+2026-12-04 03:26:05,634 INFO newspulse.premarket: Feed ET Stocks                    -> 7 fresh items
+2026-12-04 03:26:05,634 INFO newspulse.premarket: Feed Livemint Markets             -> 33 fresh items
+2026-12-04 03:26:05,699 INFO newspulse.premarket: Global cues: bias=bearish score=-0.521
+2026-12-04 03:26:05,839 INFO newspulse.premarket: Feed Google News: NSE quarterly results -> 6 fresh items
+2026-12-04 03:26:05,919 WARNING newspulse.premarket: NSE /api/corporate-announcements attempt 1/3: blocked
+2026-12-04 03:26:06,046 INFO newspulse.premarket: Feed Google News: nifty stocks    -> 38 fresh items
+2026-12-04 03:26:06,078 INFO newspulse.premarket: Feed Google News: stocks to watch moneycontrol -> 1 fresh items
+2026-12-04 03:26:06,102 INFO newspulse.premarket: Feed Google News: RBI rate decision -> 35 fresh items
+2026-12-04 03:26:06,127 INFO newspulse.premarket: Feed Google News: indian stock market today -> 12 fresh items
+2026-12-04 03:26:06,128 INFO newspulse.premarket: News total after dedupe: 138 headlines
+2026-12-04 03:26:08,122 WARNING newspulse.premarket: NSE /api/corporate-announcements attempt 2/3: blocked
+2026-12-04 03:26:12,296 WARNING newspulse.premarket: NSE /api/corporate-announcements attempt 3/3: blocked
+2026-12-04 03:26:12,296 WARNING newspulse.premarket: NSE /api/corporate-announcements: giving up, continuing without this source
+2026-12-04 03:26:12,452 WARNING newspulse.premarket: NSE /api/foSecurityInBanPeriod attempt 1/3: blocked
+2026-12-04 03:26:14,709 WARNING newspulse.premarket: NSE /api/foSecurityInBanPeriod attempt 2/3: blocked
+2026-12-04 03:26:18,914 WARNING newspulse.premarket: NSE /api/foSecurityInBanPeriod attempt 3/3: blocked
+2026-12-04 03:26:18,915 WARNING newspulse.premarket: NSE /api/foSecurityInBanPeriod: giving up, continuing without this source
+2026-12-04 03:26:19,136 INFO newspulse.premarket: F&O ban list (archive CSV): 2 symbols
+2026-12-04 03:26:19,280 WARNING newspulse.premarket: NSE /api/reportASM attempt 1/3: blocked
+2026-12-04 03:26:21,525 WARNING newspulse.premarket: NSE /api/reportASM attempt 2/3: blocked
+2026-12-04 03:26:25,902 WARNING newspulse.premarket: NSE /api/reportASM attempt 3/3: blocked
+2026-12-04 03:26:25,902 WARNING newspulse.premarket: NSE /api/reportASM: giving up, continuing without this source
+2026-12-04 03:26:26,201 WARNING newspulse.premarket: NSE /api/reportGSM attempt 1/3: blocked
+2026-12-04 03:26:28,366 WARNING newspulse.premarket: NSE /api/reportGSM attempt 2/3: blocked
+2026-12-04 03:26:32,535 WARNING newspulse.premarket: NSE /api/reportGSM attempt 3/3: blocked
+2026-12-04 03:26:32,535 WARNING newspulse.premarket: NSE /api/reportGSM: giving up, continuing without this source
+2026-12-04 03:26:32,536 INFO newspulse.premarket: Total headlines: 138 (RSS 138, NSE 0)
+2026-12-04 03:26:32,704 INFO newspulse.premarket: Matched: 15 symbols with direct news, 7 macro hits
+2026-12-04 03:26:32,705 INFO newspulse.premarket: Prompt size: 7110 chars
+2026-12-04 03:31:12,998 INFO newspulse.premarket: Gemini returned 8 candidates (attempt 1)
+2026-12-04 03:31:13,410 WARNING newspulse.premarket: ASM list unavailable — filter skipped
+2026-12-04 03:31:13,410 WARNING newspulse.premarket: GSM list unavailable — filter skipped
+2026-12-04 03:31:13,411 INFO newspulse.premarket: Wrote 2026-12-04.json with 6 picks
