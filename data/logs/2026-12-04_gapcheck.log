@@ -1,0 +1,6 @@
+2026-12-04 05:07:34,442 INFO newspulse.gapcheck: INDIGO: gap +2.14% (agrees=True), OR 5545.0-5634.0
+2026-12-04 05:07:34,453 INFO newspulse.gapcheck: OFSS: gap +0.27% (agrees=False), OR 9534.5-9623.0
+2026-12-04 05:07:34,514 INFO newspulse.gapcheck: DLF: gap -0.23% (agrees=True), OR 780.1-799.2
+2026-12-04 05:07:34,532 INFO newspulse.gapcheck: BAJFINANCE: gap -0.28% (agrees=True), OR 1078.0-1089.0
+2026-12-04 05:07:34,562 INFO newspulse.gapcheck: GODREJPROP: gap -0.08% (agrees=True), OR 1823.3-1854.0
+2026-12-04 05:07:34,594 INFO newspulse.gapcheck: TVSMOTOR: gap +0.23% (agrees=False), OR 4371.3-4403.0
