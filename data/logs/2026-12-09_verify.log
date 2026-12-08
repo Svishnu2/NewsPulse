@@ -1,0 +1,2 @@
+2026-12-08 21:59:43,016 INFO newspulse.verify: No predictions for 2026-12-09 — refreshing stats/dashboard only
+2026-12-08 21:59:43,043 INFO newspulse.verify: Stats: 22 predictions over 4 sessions, m3 68.2%, sim P&L Rs 239
