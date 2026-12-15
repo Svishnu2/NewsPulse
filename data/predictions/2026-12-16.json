@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:28:02+05:30",
+  "status": "pending",
+  "market_context": {
+    "bias": "neutral",
+    "reasons": [
+      "US markets closed lower overnight with S&P 500 down 1.30%, but US tech futures indicate mild rebound.",
+      "Brent crude declined sharply by 3.47% to 81.84, providing relief for Indian macros and domestic margins.",
+      "Domestic indices saw minor weakness yesterday closing around Nifty 25,900 amid mixed sector trends."
+    ],
+    "cues": {
+      "sp500": {
+        "last": 6893.46,
+        "change_pct": -1.3,
+        "name": "S&P 500"
+      },
+      "nasdaq": {
+        "last": 23106.43,
+        "change_pct": -0.87,
+        "name": "Nasdaq"
+      },
+      "dow_futures": {
+        "last": 48141.0,
+        "change_pct": -0.86,
+        "name": "Dow futures"
+      },
+      "nasdaq_futures": {
+        "last": 26071.5,
+        "change_pct": 0.32,
+        "name": "Nasdaq futures"
+      },
+      "nikkei": {
+        "last": NaN,
+        "change_pct": NaN,
+        "name": "Nikkei 225"
+      },
+      "hang_seng": {
+        "last": NaN,
+        "change_pct": NaN,
+        "name": "Hang Seng"
+      },
+      "brent": {
+        "last": 81.84,
+        "change_pct": -3.47,
+        "name": "Brent crude"
+      },
+      "gold": {
+        "last": 3726.6,
+        "change_pct": 1.0,
+        "name": "Gold"
+      },
+      "usdinr": {
+        "last": 91.98,
+        "change_pct": -0.43,
+        "name": "USD/INR"
+      }
+    }
+  },
+  "predictions": [
+    {
+      "symbol": "GRASIM",
+      "sector": "Cement",
+      "direction": "LONG",
+      "confidence": 78,
+      "catalyst_type": "corporate_action",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "BlackRock committing $162.7M fresh capital into Aditya Birla Renewables provides a strong fundamental and sentiment boost.",
+      "source_headline": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
+      "avg_turnover_cr": 224.65
+    },
+    {
+      "symbol": "NYKAA",
+      "sector": "Internet",
+      "direction": "LONG",
+      "confidence": 72,
+      "catalyst_type": "corporate_action",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "Post-market acquisition announcement and board outcome provide positive corporate expansion catalyst for day trading.",
+      "source_headline": "NYKAA: Acquisition",
+      "avg_turnover_cr": 178.41
+    },
+    {
+      "symbol": "BPCL",
+      "sector": "Oil & Gas",
+      "direction": "LONG",
+      "confidence": 70,
+      "catalyst_type": "macro_sector",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "Crude oil tumbled 3.47% overnight to 81.84, directly expanding marketing margins for domestic oil marketing companies.",
+      "source_headline": "PSU dividend king: ONGC, BPCL, Indian Oil or Chennai Petro: Who pays more and raises dividends consistently?",
+      "avg_turnover_cr": 148.07
+    },
+    {
+      "symbol": "SWIGGY",
+      "sector": "Internet",
+      "direction": "SHORT",
+      "confidence": 66,
+      "catalyst_type": "other",
+      "priced_in": false,
+      "expected_behavior": "follow_through",
+      "rationale": "F&O buildup shows clear short accumulation with 16% jump in open interest, signaling continuation of downward pressure.",
+      "source_headline": "F&O Buildup Report Dec 15: 69 Short Signals as Swiggy OI Jumps 16% - NiftyTrader",
+      "avg_turnover_cr": 923.18
+    },
+    {
+      "symbol": "POWERGRID",
+      "sector": "Power",
+      "direction": "LONG",
+      "confidence": 65,
+      "catalyst_type": "corporate_action",
+      "priced_in": false,
+      "expected_behavior": "fade_risk",
+      "rationale": "Fresh late-evening acquisition notification could prompt a bounce after yesterday's 2% drop as a market drag.",
+      "source_headline": "POWERGRID: Acquisition",
+      "avg_turnover_cr": 316.52
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sector": "Pharma",
+      "direction": "LONG",
+      "confidence": 64,
+      "catalyst_type": "rating_action",
+      "priced_in": true,
+      "expected_behavior": "follow_through",
+      "rationale": "Credit rating reaffirmation and continued defensive sector tailwinds support ongoing strength after leading gains yesterday.",
+      "source_headline": "SUNPHARMA: Credit Rating",
+      "avg_turnover_cr": 414.96
+    }
+  ]
+}
