@@ -24,3 +24,5 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-15 21:58:02,090 INFO newspulse.premarket: Prompt size: 12824 chars
 2026-12-15 21:59:25,238 INFO newspulse.premarket: Gemini returned 8 candidates (attempt 1)
 2026-12-15 21:59:25,588 INFO newspulse.premarket: Wrote 2026-12-16.json with 6 picks
+2026-12-16 13:38:50,849 INFO newspulse.premarket: Pre-market job starting at 2026-12-16T19:08:50+05:30
+2026-12-16 13:38:50,849 WARNING newspulse.premarket: ABORT: started 19:08 IST, after the 09:10 cutoff (GitHub cron lateness guard). Predictions made this close to the open would be unusable.
