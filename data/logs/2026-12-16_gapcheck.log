@@ -1,0 +1,6 @@
+2026-12-16 00:13:50,298 INFO newspulse.gapcheck: NYKAA: gap +nan% (agrees=False), OR 369.9-373.0
+2026-12-16 00:13:50,320 INFO newspulse.gapcheck: SWIGGY: gap +nan% (agrees=False), OR 203.54-207.84
+2026-12-16 00:13:50,338 INFO newspulse.gapcheck: SUNPHARMA: gap +nan% (agrees=False), OR 1988.8-2008.1
+2026-12-16 00:13:50,372 INFO newspulse.gapcheck: POWERGRID: gap +nan% (agrees=False), OR 265.3-268.0
+2026-12-16 00:13:50,425 INFO newspulse.gapcheck: BPCL: gap +nan% (agrees=False), OR 295.45-300.0
+2026-12-16 00:13:50,473 INFO newspulse.gapcheck: GRASIM: gap +nan% (agrees=False), OR 3140.5-3162.4

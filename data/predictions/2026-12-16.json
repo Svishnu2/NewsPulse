@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "generated_at": "2026-12-16T03:28:02+05:30",
-  "status": "pending",
+  "status": "gap_checked",
   "market_context": {
     "bias": "neutral",
     "reasons": [
@@ -68,7 +68,18 @@
       "expected_behavior": "follow_through",
       "rationale": "BlackRock committing $162.7M fresh capital into Aditya Birla Renewables provides a strong fundamental and sentiment boost.",
       "source_headline": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
-      "avg_turnover_cr": 224.65
+      "avg_turnover_cr": 224.65,
+      "gap_check": {
+        "prev_close": NaN,
+        "open": 3140.5,
+        "gap_pct": NaN,
+        "or_high": 3162.4,
+        "or_low": 3140.5,
+        "price_0930": 3146.5,
+        "gap_agrees": false,
+        "interval": "1m",
+        "checked_at": "2026-12-16T05:43:50+05:30"
+      }
     },
     {
       "symbol": "NYKAA",
@@ -80,7 +91,18 @@
       "expected_behavior": "follow_through",
       "rationale": "Post-market acquisition announcement and board outcome provide positive corporate expansion catalyst for day trading.",
       "source_headline": "NYKAA: Acquisition",
-      "avg_turnover_cr": 178.41
+      "avg_turnover_cr": 178.41,
+      "gap_check": {
+        "prev_close": NaN,
+        "open": 369.9,
+        "gap_pct": NaN,
+        "or_high": 373.0,
+        "or_low": 369.9,
+        "price_0930": 372.85,
+        "gap_agrees": false,
+        "interval": "1m",
+        "checked_at": "2026-12-16T05:43:50+05:30"
+      }
     },
     {
       "symbol": "BPCL",
@@ -92,7 +114,18 @@
       "expected_behavior": "follow_through",
       "rationale": "Crude oil tumbled 3.47% overnight to 81.84, directly expanding marketing margins for domestic oil marketing companies.",
       "source_headline": "PSU dividend king: ONGC, BPCL, Indian Oil or Chennai Petro: Who pays more and raises dividends consistently?",
-      "avg_turnover_cr": 148.07
+      "avg_turnover_cr": 148.07,
+      "gap_check": {
+        "prev_close": NaN,
+        "open": 300.0,
+        "gap_pct": NaN,
+        "or_high": 300.0,
+        "or_low": 295.45,
+        "price_0930": 296.5,
+        "gap_agrees": false,
+        "interval": "1m",
+        "checked_at": "2026-12-16T05:43:50+05:30"
+      }
     },
     {
       "symbol": "SWIGGY",
@@ -104,7 +137,18 @@
       "expected_behavior": "follow_through",
       "rationale": "F&O buildup shows clear short accumulation with 16% jump in open interest, signaling continuation of downward pressure.",
       "source_headline": "F&O Buildup Report Dec 15: 69 Short Signals as Swiggy OI Jumps 16% - NiftyTrader",
-      "avg_turnover_cr": 923.18
+      "avg_turnover_cr": 923.18,
+      "gap_check": {
+        "prev_close": NaN,
+        "open": 204.31,
+        "gap_pct": NaN,
+        "or_high": 207.84,
+        "or_low": 203.54,
+        "price_0930": 206.53,
+        "gap_agrees": false,
+        "interval": "1m",
+        "checked_at": "2026-12-16T05:43:50+05:30"
+      }
     },
     {
       "symbol": "POWERGRID",
@@ -116,7 +160,18 @@
       "expected_behavior": "fade_risk",
       "rationale": "Fresh late-evening acquisition notification could prompt a bounce after yesterday's 2% drop as a market drag.",
       "source_headline": "POWERGRID: Acquisition",
-      "avg_turnover_cr": 316.52
+      "avg_turnover_cr": 316.52,
+      "gap_check": {
+        "prev_close": NaN,
+        "open": 268.0,
+        "gap_pct": NaN,
+        "or_high": 268.0,
+        "or_low": 265.3,
+        "price_0930": 265.65,
+        "gap_agrees": false,
+        "interval": "1m",
+        "checked_at": "2026-12-16T05:43:50+05:30"
+      }
     },
     {
       "symbol": "SUNPHARMA",
@@ -128,7 +183,18 @@
       "expected_behavior": "follow_through",
       "rationale": "Credit rating reaffirmation and continued defensive sector tailwinds support ongoing strength after leading gains yesterday.",
       "source_headline": "SUNPHARMA: Credit Rating",
-      "avg_turnover_cr": 414.96
+      "avg_turnover_cr": 414.96,
+      "gap_check": {
+        "prev_close": NaN,
+        "open": 2003.6,
+        "gap_pct": NaN,
+        "or_high": 2008.1,
+        "or_low": 1988.8,
+        "price_0930": 1992.5,
+        "gap_agrees": false,
+        "interval": "1m",
+        "checked_at": "2026-12-16T05:43:50+05:30"
+      }
     }
   ]
 }
