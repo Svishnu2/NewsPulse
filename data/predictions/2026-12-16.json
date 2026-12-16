@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "generated_at": "2026-12-16T03:28:02+05:30",
-  "status": "gap_checked",
+  "status": "verified",
   "market_context": {
     "bias": "neutral",
     "reasons": [
@@ -79,6 +79,39 @@
         "gap_agrees": false,
         "interval": "1m",
         "checked_at": "2026-12-16T05:43:50+05:30"
+      },
+      "verification": {
+        "prev_close": NaN,
+        "open": 3139.2,
+        "high": 3162.2,
+        "low": 3130.7,
+        "close": 3155.9,
+        "gap_pct": NaN,
+        "price_0930": 3141.8,
+        "price_1510": 3155.9,
+        "interval": "1m",
+        "m1_gap": false,
+        "m2_day_direction": false,
+        "m3_tradeable": true,
+        "mfe_pct": 0.65,
+        "mae_pct": -0.1,
+        "trade": {
+          "outcome": "LOSS",
+          "entry_time": "2026-12-16 09:56:00+05:30",
+          "entry_price": 3153.4,
+          "stop": 3130.7,
+          "target": 3200.7,
+          "exit_time": "2026-12-16 10:18:00+05:30",
+          "exit_price": 3155.9,
+          "exit_reason": "eod",
+          "slippage_pct": 0.0,
+          "exit_quality": "normal",
+          "gross_pct": 0.08,
+          "costs_pct": 0.1,
+          "pnl_pct": -0.02,
+          "pnl_inr": -2.0
+        },
+        "verified_at": "2026-12-16T10:18:57+05:30"
       }
     },
     {
@@ -102,6 +135,29 @@
         "gap_agrees": false,
         "interval": "1m",
         "checked_at": "2026-12-16T05:43:50+05:30"
+      },
+      "verification": {
+        "prev_close": NaN,
+        "open": 377.95,
+        "high": 378.2,
+        "low": 374.75,
+        "close": 375.6,
+        "gap_pct": NaN,
+        "price_0930": 376.4,
+        "price_1510": 375.6,
+        "interval": "1m",
+        "m1_gap": false,
+        "m2_day_direction": false,
+        "m3_tradeable": false,
+        "mfe_pct": 0.32,
+        "mae_pct": -0.44,
+        "trade": {
+          "outcome": "NO_ENTRY",
+          "pnl_pct": 0.0,
+          "pnl_inr": 0.0,
+          "reason": "no_breakout"
+        },
+        "verified_at": "2026-12-16T10:18:57+05:30"
       }
     },
     {
@@ -125,6 +181,29 @@
         "gap_agrees": false,
         "interval": "1m",
         "checked_at": "2026-12-16T05:43:50+05:30"
+      },
+      "verification": {
+        "prev_close": NaN,
+        "open": 299.95,
+        "high": 300.3,
+        "low": 296.8,
+        "close": 298.0,
+        "gap_pct": NaN,
+        "price_0930": 298.05,
+        "price_1510": 298.0,
+        "interval": "1m",
+        "m1_gap": false,
+        "m2_day_direction": false,
+        "m3_tradeable": false,
+        "mfe_pct": 0.23,
+        "mae_pct": -0.42,
+        "trade": {
+          "outcome": "NO_ENTRY",
+          "pnl_pct": 0.0,
+          "pnl_inr": 0.0,
+          "reason": "no_breakout"
+        },
+        "verified_at": "2026-12-16T10:18:57+05:30"
       }
     },
     {
@@ -148,6 +227,39 @@
         "gap_agrees": false,
         "interval": "1m",
         "checked_at": "2026-12-16T05:43:50+05:30"
+      },
+      "verification": {
+        "prev_close": NaN,
+        "open": 215.4,
+        "high": 218.15,
+        "low": 212.37,
+        "close": 214.82,
+        "gap_pct": NaN,
+        "price_0930": 215.96,
+        "price_1510": 214.82,
+        "interval": "1m",
+        "m1_gap": false,
+        "m2_day_direction": false,
+        "m3_tradeable": true,
+        "mfe_pct": 1.66,
+        "mae_pct": -0.66,
+        "trade": {
+          "outcome": "LOSS",
+          "entry_time": "2026-12-16 09:51:00+05:30",
+          "entry_price": 214.19,
+          "stop": 216.33,
+          "target": 210.98,
+          "exit_time": "2026-12-16 10:14:00+05:30",
+          "exit_price": 216.33,
+          "exit_reason": "stop",
+          "slippage_pct": 0.0,
+          "exit_quality": "normal",
+          "gross_pct": -1.0,
+          "costs_pct": 0.1,
+          "pnl_pct": -1.1,
+          "pnl_inr": -110.0
+        },
+        "verified_at": "2026-12-16T10:18:57+05:30"
       }
     },
     {
@@ -171,6 +283,39 @@
         "gap_agrees": false,
         "interval": "1m",
         "checked_at": "2026-12-16T05:43:50+05:30"
+      },
+      "verification": {
+        "prev_close": NaN,
+        "open": 262.25,
+        "high": 264.0,
+        "low": 261.9,
+        "close": 263.95,
+        "gap_pct": NaN,
+        "price_0930": 262.95,
+        "price_1510": 263.95,
+        "interval": "1m",
+        "m1_gap": false,
+        "m2_day_direction": false,
+        "m3_tradeable": true,
+        "mfe_pct": 0.4,
+        "mae_pct": -0.34,
+        "trade": {
+          "outcome": "WIN",
+          "entry_time": "2026-12-16 09:32:00+05:30",
+          "entry_price": 263.35,
+          "stop": 261.9,
+          "target": 267.3,
+          "exit_time": "2026-12-16 10:18:00+05:30",
+          "exit_price": 263.95,
+          "exit_reason": "eod",
+          "slippage_pct": 0.0,
+          "exit_quality": "normal",
+          "gross_pct": 0.23,
+          "costs_pct": 0.1,
+          "pnl_pct": 0.13,
+          "pnl_inr": 13.0
+        },
+        "verified_at": "2026-12-16T10:18:57+05:30"
       }
     },
     {
@@ -194,6 +339,39 @@
         "gap_agrees": false,
         "interval": "1m",
         "checked_at": "2026-12-16T05:43:50+05:30"
+      },
+      "verification": {
+        "prev_close": NaN,
+        "open": 2034.2,
+        "high": 2038.0,
+        "low": 2021.3,
+        "close": 2036.4,
+        "gap_pct": NaN,
+        "price_0930": 2026.5,
+        "price_1510": 2036.4,
+        "interval": "1m",
+        "m1_gap": false,
+        "m2_day_direction": false,
+        "m3_tradeable": true,
+        "mfe_pct": 0.57,
+        "mae_pct": -0.13,
+        "trade": {
+          "outcome": "LOSS",
+          "entry_time": "2026-12-16 10:00:00+05:30",
+          "entry_price": 2036.5,
+          "stop": 2021.3,
+          "target": 2067.05,
+          "exit_time": "2026-12-16 10:18:00+05:30",
+          "exit_price": 2036.4,
+          "exit_reason": "eod",
+          "slippage_pct": 0.0,
+          "exit_quality": "normal",
+          "gross_pct": -0.0,
+          "costs_pct": 0.1,
+          "pnl_pct": -0.1,
+          "pnl_inr": -10.0
+        },
+        "verified_at": "2026-12-16T10:18:57+05:30"
       }
     }
   ]

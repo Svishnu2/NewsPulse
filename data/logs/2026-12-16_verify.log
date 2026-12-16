@@ -1,0 +1,8 @@
+2026-12-16 04:48:57,708 INFO newspulse.verify: NYKAA: m1=False m2=False m3=False trade=NO_ENTRY 0.00%
+2026-12-16 04:48:57,711 INFO newspulse.verify: SWIGGY: m1=False m2=False m3=True trade=LOSS -1.10%
+2026-12-16 04:48:57,729 INFO newspulse.verify: GRASIM: m1=False m2=False m3=True trade=LOSS -0.02%
+2026-12-16 04:48:57,730 INFO newspulse.verify: BPCL: m1=False m2=False m3=False trade=NO_ENTRY 0.00%
+2026-12-16 04:48:57,802 INFO newspulse.verify: POWERGRID: m1=False m2=False m3=True trade=WIN 0.13%
+2026-12-16 04:48:57,817 INFO newspulse.verify: SUNPHARMA: m1=False m2=False m3=True trade=LOSS -0.10%
+2026-12-16 04:48:57,818 INFO newspulse.verify: Verified 6 predictions for 2026-12-16
+2026-12-16 04:48:57,821 INFO newspulse.verify: Stats: 28 predictions over 5 sessions, m3 67.9%, sim P&L Rs 130
