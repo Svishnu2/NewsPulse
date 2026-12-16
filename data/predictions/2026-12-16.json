@@ -70,15 +70,15 @@
       "source_headline": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
       "avg_turnover_cr": 224.65,
       "gap_check": {
-        "prev_close": NaN,
-        "open": 3140.5,
-        "gap_pct": NaN,
-        "or_high": 3162.4,
-        "or_low": 3140.5,
-        "price_0930": 3146.5,
+        "prev_close": 3144.7,
+        "open": 3139.2,
+        "gap_pct": -0.17,
+        "or_high": 3153.1,
+        "or_low": 3130.7,
+        "price_0930": 3141.8,
         "gap_agrees": false,
         "interval": "1m",
-        "checked_at": "2026-12-16T05:43:50+05:30"
+        "checked_at": "2026-12-16T20:47:49+05:30"
       },
       "verification": {
         "prev_close": NaN,
@@ -126,15 +126,15 @@
       "source_headline": "NYKAA: Acquisition",
       "avg_turnover_cr": 178.41,
       "gap_check": {
-        "prev_close": NaN,
-        "open": 369.9,
-        "gap_pct": NaN,
-        "or_high": 373.0,
-        "or_low": 369.9,
-        "price_0930": 372.85,
-        "gap_agrees": false,
+        "prev_close": 376.8,
+        "open": 377.95,
+        "gap_pct": 0.31,
+        "or_high": 378.2,
+        "or_low": 375.1,
+        "price_0930": 376.4,
+        "gap_agrees": true,
         "interval": "1m",
-        "checked_at": "2026-12-16T05:43:50+05:30"
+        "checked_at": "2026-12-16T20:47:49+05:30"
       },
       "verification": {
         "prev_close": NaN,
@@ -172,15 +172,15 @@
       "source_headline": "PSU dividend king: ONGC, BPCL, Indian Oil or Chennai Petro: Who pays more and raises dividends consistently?",
       "avg_turnover_cr": 148.07,
       "gap_check": {
-        "prev_close": NaN,
-        "open": 300.0,
-        "gap_pct": NaN,
-        "or_high": 300.0,
-        "or_low": 295.45,
-        "price_0930": 296.5,
+        "prev_close": 301.0,
+        "open": 299.95,
+        "gap_pct": -0.35,
+        "or_high": 300.3,
+        "or_low": 297.75,
+        "price_0930": 298.05,
         "gap_agrees": false,
         "interval": "1m",
-        "checked_at": "2026-12-16T05:43:50+05:30"
+        "checked_at": "2026-12-16T20:47:49+05:30"
       },
       "verification": {
         "prev_close": NaN,
@@ -218,15 +218,15 @@
       "source_headline": "F&O Buildup Report Dec 15: 69 Short Signals as Swiggy OI Jumps 16% - NiftyTrader",
       "avg_turnover_cr": 923.18,
       "gap_check": {
-        "prev_close": NaN,
-        "open": 204.31,
-        "gap_pct": NaN,
-        "or_high": 207.84,
-        "or_low": 203.54,
-        "price_0930": 206.53,
-        "gap_agrees": false,
+        "prev_close": 216.02,
+        "open": 215.4,
+        "gap_pct": -0.29,
+        "or_high": 218.15,
+        "or_low": 214.3,
+        "price_0930": 215.96,
+        "gap_agrees": true,
         "interval": "1m",
-        "checked_at": "2026-12-16T05:43:50+05:30"
+        "checked_at": "2026-12-16T20:47:49+05:30"
       },
       "verification": {
         "prev_close": NaN,
@@ -274,15 +274,15 @@
       "source_headline": "POWERGRID: Acquisition",
       "avg_turnover_cr": 316.52,
       "gap_check": {
-        "prev_close": NaN,
-        "open": 268.0,
-        "gap_pct": NaN,
-        "or_high": 268.0,
-        "or_low": 265.3,
-        "price_0930": 265.65,
+        "prev_close": 263.5,
+        "open": 262.25,
+        "gap_pct": -0.47,
+        "or_high": 263.35,
+        "or_low": 261.9,
+        "price_0930": 262.95,
         "gap_agrees": false,
         "interval": "1m",
-        "checked_at": "2026-12-16T05:43:50+05:30"
+        "checked_at": "2026-12-16T20:47:49+05:30"
       },
       "verification": {
         "prev_close": NaN,
@@ -330,15 +330,15 @@
       "source_headline": "SUNPHARMA: Credit Rating",
       "avg_turnover_cr": 414.96,
       "gap_check": {
-        "prev_close": NaN,
-        "open": 2003.6,
-        "gap_pct": NaN,
-        "or_high": 2008.1,
-        "or_low": 1988.8,
-        "price_0930": 1992.5,
+        "prev_close": 2042.6,
+        "open": 2034.2,
+        "gap_pct": -0.41,
+        "or_high": 2036.4,
+        "or_low": 2021.3,
+        "price_0930": 2026.5,
         "gap_agrees": false,
         "interval": "1m",
-        "checked_at": "2026-12-16T05:43:50+05:30"
+        "checked_at": "2026-12-16T20:47:49+05:30"
       },
       "verification": {
         "prev_close": NaN,
