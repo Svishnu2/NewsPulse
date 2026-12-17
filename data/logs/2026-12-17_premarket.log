@@ -1,0 +1,2 @@
+2026-12-17 08:42:21,537 INFO newspulse.premarket: Pre-market job starting at 2026-12-17T14:12:21+05:30
+2026-12-17 08:42:21,537 WARNING newspulse.premarket: ABORT: started 14:12 IST, after the 09:10 cutoff (GitHub cron lateness guard). Predictions made this close to the open would be unusable.
